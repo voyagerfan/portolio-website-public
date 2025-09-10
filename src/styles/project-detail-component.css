@@ -1,0 +1,62 @@
+.section-container {
+    padding: 20px;
+    margin: auto;
+    width: 80%;
+    border-bottom: 1px solid #333
+}
+
+.section-container-div {
+    margin-left: 2rem;
+}
+
+.video-demo-section {
+    display: flex;
+    flex-direction: row;
+    gap: 3rem;
+    align-items: center;
+}
+
+td {
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+}
+
+.screenshot-section {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+}
+
+.image-caption-pair {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.image-caption-pair img {
+    width: 120px;
+    height: auto;
+    display: block;
+    object-fit: cover;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.image-caption-pair img:hover {
+    transition: box-shadow 0.3s ease;
+    transform: scale(1.05);
+}
+
+figcaption {
+    padding-top: 10px;    
+}
+
+.listItem {
+    line-height: 1.6;
+}
+
+.timeStampRow {
+    line-height: 1.6; 
+}
+

@@ -1,0 +1,19 @@
+.project-list-parent-container {
+    display: flex;
+    flex-direction: column; 
+    margin-bottom: 100px;
+    width: 100%;
+    gap: 5rem;
+}
+
+.header-and-searchbar {
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    justify-content: center;
+    width: 100%;
+}
+
+.header-and-searchbar h2 {
+    margin-bottom: 0px;
+}

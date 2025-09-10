@@ -1,0 +1,105 @@
+.parent-container {
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 100px;
+}
+
+.parent-container p,
+.parent-container ul,
+.parent-container li {
+  font-size: 18px;
+}
+
+.page-title {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+section {
+    padding-left: 50px;
+    padding-right: 50px;
+}
+
+.inner-section {
+    padding-left: 30px;
+}
+
+.inner-section-content {
+    padding-left: 30px;
+    padding-right: 30px;
+}
+
+.skills-and-technology {
+    display: flex;
+    flex-direction: row;
+    
+}
+
+.radar-div {
+    display: flex;
+    width: 50%;
+    flex-direction: column;
+    align-items: center;    
+    justify-content: flex-start;
+}
+
+.language-div {
+    width: 50%;
+}
+
+.tools {
+    display: flex;
+}
+
+.tools img {
+    height: 600x;
+    width: 600px;
+}
+
+.tool-text {
+    display: flex;
+    width: 50%;
+    flex-direction: column;
+}
+
+.frameworks {
+    display: flex; 
+}
+
+.framework-text {
+    display: flex;
+    width: 50%;
+    flex-direction: column;
+}
+
+.framework-icon-div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;    
+    justify-content: flex-end; 
+    width: 50%;
+    padding-top: 20px;
+}
+
+.parent-container h2, h3, h4, ul {
+    margin-bottom: 0px;
+}
+
+.page-anchors {
+    margin: 0 auto;
+    border-top: 1px solid;
+    border-bottom: 1px solid;
+    border-color: black;
+    padding: 7px;
+    font-size: 20px;
+}
+
+.page-anchors a {
+     color: #333;
+     text-decoration: none;
+}
+
+.page-anchors a:hover {
+    color: #0077cc;
+    text-decoration: underline;
+}

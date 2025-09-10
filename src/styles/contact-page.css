@@ -1,0 +1,28 @@
+.contact-page-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;   
+    justify-content: center;
+    margin-bottom: 100px;
+    width: 100%;
+    gap: 5rem;
+}
+
+.contact-page-section {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: center;
+  width: 100%;
+}
+
+.contact-page-section > * {
+  display: flex;
+  justify-content: center;
+}
+
+.contact-page-container h2 {
+    margin-bottom: 0px;
+    text-decoration: underline;
+
+}
